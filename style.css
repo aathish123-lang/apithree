@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    margin: 25px;
+}
+.adv{
+    box-shadow: 0 0 40px blue;
+    width: 70%;
+    min-height: 300px;
+    height: 100%;
+    background: black;
+    border-radius: 25px;
+    margin-bottom: 25px;
+    padding: 10px;
+}
+.advicer{
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+}
+#butn{
+    background: gray;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: 2s;
+}
+#butn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 40px black;
+}
+@media (max-width:1050px){
+    .adv{
+        width: 80%;
+        max-width: 800px;
+    }
+    .advicer{
+        width: 100%;
+        max-width: 700px;
+    }
+}
